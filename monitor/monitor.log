@@ -1,0 +1,702 @@
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-06T18:36:55.527349+00:00 | https://www.google.com | UP | HTTP 200 | 447.3 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x77dbe667bcb0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-06T18:37:06.631104+00:00 | https://github.com | UP | HTTP 200 | 1091.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x77dbe5fa9bd0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-06T18:37:17.258839+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 615.2 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x77dbe5fa9810>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-06T18:37:27.456881+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 186.7 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x77dbe5fd56e0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-06T18:42:53.033241+00:00 | https://www.google.com | UP | HTTP 200 | 447.6 ms
+  ! server rejected report: 401 {"error":"unauthorized"}
+
+2026-11-06T18:42:54.416419+00:00 | https://github.com | UP | HTTP 200 | 542.7 ms
+  ! server rejected report: 401 {"error":"unauthorized"}
+
+2026-11-06T18:42:55.608985+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 588.3 ms
+  ! server rejected report: 401 {"error":"unauthorized"}
+
+2026-11-06T18:42:56.362005+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 138.9 ms
+  ! server rejected report: 401 {"error":"unauthorized"}
+
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-06T18:46:49.939399+00:00 | https://www.google.com | UP | HTTP 200 | 503.2 ms
+2026-11-06T18:46:51.376037+00:00 | https://github.com | UP | HTTP 200 | 563.4 ms
+2026-11-06T18:46:52.854524+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 586.7 ms
+2026-11-06T18:46:53.757152+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.0 ms
+2026-11-06T18:47:55.080936+00:00 | https://www.google.com | UP | HTTP 200 | 456.7 ms
+2026-11-06T18:47:56.511622+00:00 | https://github.com | UP | HTTP 200 | 547.6 ms
+2026-11-06T18:47:57.926403+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 534.0 ms
+2026-11-06T18:47:58.822751+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.7 ms
+2026-11-06T18:49:00.173005+00:00 | https://www.google.com | UP | HTTP 200 | 436.6 ms
+2026-11-06T18:49:01.622830+00:00 | https://github.com | UP | HTTP 200 | 539.7 ms
+2026-11-06T18:49:03.030976+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 513.0 ms
+2026-11-06T18:49:03.937830+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.9 ms
+2026-11-06T18:50:05.292569+00:00 | https://www.google.com | UP | HTTP 200 | 464.0 ms
+2026-11-06T18:50:06.744308+00:00 | https://github.com | UP | HTTP 200 | 539.8 ms
+2026-11-06T18:50:08.231300+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 568.9 ms
+2026-11-06T18:50:09.147377+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.2 ms
+2026-11-06T18:51:10.547975+00:00 | https://www.google.com | UP | HTTP 200 | 524.5 ms
+2026-11-06T18:51:12.188348+00:00 | https://github.com | UP | HTTP 200 | 723.0 ms
+2026-11-06T18:51:14.167935+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1015.6 ms
+2026-11-06T18:51:15.279025+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 20.8 ms
+2026-11-06T18:52:17.288921+00:00 | https://www.google.com | UP | HTTP 200 | 1026.3 ms
+2026-11-06T18:52:19.250690+00:00 | https://github.com | UP | HTTP 200 | 951.8 ms
+2026-11-06T18:52:21.131000+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 778.4 ms
+2026-11-06T18:52:22.500419+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 308.8 ms
+2026-11-06T18:53:24.194481+00:00 | https://www.google.com | UP | HTTP 200 | 618.0 ms
+2026-11-06T18:53:25.855433+00:00 | https://github.com | UP | HTTP 200 | 712.0 ms
+2026-11-06T18:53:27.451053+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 653.9 ms
+2026-11-06T18:53:29.102197+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 229.3 ms
+2026-11-06T18:54:30.557791+00:00 | https://www.google.com | UP | HTTP 200 | 517.6 ms
+2026-11-06T18:54:32.247484+00:00 | https://github.com | UP | HTTP 200 | 736.1 ms
+2026-11-06T18:54:33.713768+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 570.9 ms
+2026-11-06T18:54:34.635675+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.3 ms
+2026-11-06T18:55:36.038833+00:00 | https://www.google.com | UP | HTTP 200 | 513.1 ms
+2026-11-06T18:55:37.648687+00:00 | https://github.com | UP | HTTP 200 | 662.5 ms
+2026-11-06T18:55:39.239922+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 616.2 ms
+2026-11-06T18:55:40.224534+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 24.4 ms
+2026-11-06T18:56:41.854149+00:00 | https://www.google.com | UP | HTTP 200 | 677.8 ms
+2026-11-06T18:56:43.617667+00:00 | https://github.com | UP | HTTP 200 | 867.8 ms
+2026-11-06T18:56:45.140008+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 590.5 ms
+2026-11-06T18:56:46.168521+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 79.0 ms
+2026-11-06T18:57:47.534890+00:00 | https://www.google.com | UP | HTTP 200 | 461.4 ms
+2026-11-06T18:57:48.987343+00:00 | https://github.com | UP | HTTP 200 | 581.1 ms
+2026-11-06T18:57:50.503114+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 621.7 ms
+2026-11-06T18:57:51.418636+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.6 ms
+2026-11-06T18:58:52.774387+00:00 | https://www.google.com | UP | HTTP 200 | 470.0 ms
+2026-11-06T18:58:54.227998+00:00 | https://github.com | UP | HTTP 200 | 523.8 ms
+2026-11-06T18:58:55.647110+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 521.8 ms
+2026-11-06T18:58:56.554887+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 15.9 ms
+2026-11-06T18:59:57.887339+00:00 | https://www.google.com | UP | HTTP 200 | 437.4 ms
+2026-11-06T18:59:59.328043+00:00 | https://github.com | UP | HTTP 200 | 569.6 ms
+2026-11-06T19:00:00.777907+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 563.9 ms
+2026-11-06T19:00:01.696133+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.5 ms
+2026-11-06T19:01:03.014936+00:00 | https://www.google.com | UP | HTTP 200 | 428.0 ms
+2026-11-06T19:01:04.467051+00:00 | https://github.com | UP | HTTP 200 | 546.3 ms
+2026-11-06T19:01:05.889620+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 531.5 ms
+2026-11-06T19:01:06.787792+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.7 ms
+2026-11-06T19:02:08.132883+00:00 | https://www.google.com | UP | HTTP 200 | 445.5 ms
+2026-11-06T19:02:09.587495+00:00 | https://github.com | UP | HTTP 200 | 530.2 ms
+2026-11-06T19:02:10.981833+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 515.7 ms
+2026-11-06T19:02:11.864168+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.7 ms
+2026-11-06T19:03:13.239597+00:00 | https://www.google.com | UP | HTTP 200 | 466.2 ms
+2026-11-06T19:03:14.740105+00:00 | https://github.com | UP | HTTP 200 | 590.9 ms
+2026-11-06T19:03:16.180307+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 534.6 ms
+2026-11-06T19:03:17.083629+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.7 ms
+2026-11-06T19:04:18.442303+00:00 | https://www.google.com | UP | HTTP 200 | 447.5 ms
+2026-11-06T19:04:19.874829+00:00 | https://github.com | UP | HTTP 200 | 529.4 ms
+2026-11-06T19:04:21.288368+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 519.9 ms
+2026-11-06T19:04:22.188666+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.5 ms
+2026-11-06T19:05:23.533815+00:00 | https://www.google.com | UP | HTTP 200 | 434.7 ms
+2026-11-06T19:05:24.965023+00:00 | https://github.com | UP | HTTP 200 | 531.4 ms
+2026-11-06T19:05:26.405059+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 570.3 ms
+2026-11-06T19:05:27.299076+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.2 ms
+2026-11-06T19:06:28.689539+00:00 | https://www.google.com | UP | HTTP 200 | 483.1 ms
+2026-11-06T19:06:30.134607+00:00 | https://github.com | UP | HTTP 200 | 539.5 ms
+2026-11-06T19:06:31.560618+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 520.5 ms
+2026-11-06T19:06:32.469877+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.4 ms
+2026-11-06T19:07:33.792258+00:00 | https://www.google.com | UP | HTTP 200 | 433.1 ms
+2026-11-06T19:07:35.224362+00:00 | https://github.com | UP | HTTP 200 | 556.9 ms
+2026-11-06T19:07:36.693139+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 557.5 ms
+2026-11-06T19:07:37.597732+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 35.1 ms
+2026-11-06T19:08:38.956106+00:00 | https://www.google.com | UP | HTTP 200 | 457.8 ms
+2026-11-06T19:08:40.398380+00:00 | https://github.com | UP | HTTP 200 | 555.1 ms
+2026-11-06T19:08:41.825071+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 545.5 ms
+2026-11-06T19:08:42.865292+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 116.0 ms
+2026-11-06T19:09:44.194677+00:00 | https://www.google.com | UP | HTTP 200 | 425.0 ms
+2026-11-06T19:09:45.611099+00:00 | https://github.com | UP | HTTP 200 | 504.5 ms
+2026-11-06T19:09:47.050747+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 553.4 ms
+2026-11-06T19:09:47.944265+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.4 ms
+2026-11-06T19:10:49.299226+00:00 | https://www.google.com | UP | HTTP 200 | 444.8 ms
+2026-11-06T19:10:50.691377+00:00 | https://github.com | UP | HTTP 200 | 494.6 ms
+2026-11-06T19:10:52.100785+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 533.0 ms
+2026-11-06T19:10:53.003469+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.9 ms
+2026-11-06T19:16:14.215161+00:00 | https://www.google.com | UP | HTTP 200 | 1186.6 ms
+2026-11-06T19:16:16.012425+00:00 | https://github.com | UP | HTTP 200 | 772.2 ms
+2026-11-06T19:16:17.447175+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 540.0 ms
+2026-11-06T19:16:18.454648+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 118.5 ms
+2026-11-06T19:17:19.826914+00:00 | https://www.google.com | UP | HTTP 200 | 468.8 ms
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-12T10:05:20.202990+00:00 | https://www.google.com | DOWN | HTTP 0 | 16796.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:05:39.770977+00:00 | https://github.com | DOWN | HTTP 0 | 17291.0 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:05:57.066664+00:00 | https://www.wikipedia.org | DOWN | HTTP 0 | 16154.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:06:14.704217+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 15360.0 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:07:33.512771+00:00 | https://www.google.com | DOWN | HTTP 0 | 15736.3 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:07:50.798874+00:00 | https://github.com | DOWN | HTTP 0 | 16158.5 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:08:08.431775+00:00 | https://www.wikipedia.org | DOWN | HTTP 0 | 15359.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:08:28.797101+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 17292.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:09:47.530500+00:00 | https://www.google.com | DOWN | HTTP 0 | 17593.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:10:07.101214+00:00 | https://github.com | DOWN | HTTP 0 | 17293.4 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-12T10:10:24.394131+00:00 | https://www.wikipedia.org | DOWN | HTTP 0 | 16154.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+Monitor started. Reporting to http://YOUR_EC2_PUBLIC_IP:5000/api/report
+2026-11-18T05:30:59.728722+00:00 | https://www.google.com | UP | HTTP 200 | 888.3 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T05:31:02.660995+00:00 | https://github.com | UP | HTTP 200 | 2694.3 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T05:31:03.642095+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 944.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T05:31:04.053791+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 374.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+Monitor started. Reporting to http://YOUR_EC2_PUBLIC_IP:5000/api/report
+2026-11-18T05:58:55.303103+00:00 | https://www.google.com | UP | HTTP 200 | 899.5 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T05:59:02.463360+00:00 | https://github.com | UP | HTTP 200 | 1925.2 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T05:59:06.150861+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1563.3 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+Monitor started. Reporting to http://YOUR_EC2_PUBLIC_IP:5000/api/report
+2026-11-18T17:48:36.380144+00:00 | https://www.google.com | UP | HTTP 200 | 530.8 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T17:48:37.267612+00:00 | https://github.com | UP | HTTP 200 | 771.2 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T17:48:38.028129+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 751.6 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-18T17:48:38.400527+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 365.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-18T17:56:03.852171+00:00 | https://www.google.com | UP | HTTP 200 | 538.4 ms
+2026-11-18T17:56:05.904448+00:00 | https://github.com | UP | HTTP 200 | 651.6 ms
+2026-11-18T17:56:07.800270+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 648.7 ms
+2026-11-18T17:56:09.214323+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 156.4 ms
+2026-11-18T17:57:10.956977+00:00 | https://www.google.com | UP | HTTP 200 | 512.6 ms
+2026-11-18T17:57:12.853605+00:00 | https://github.com | UP | HTTP 200 | 642.5 ms
+2026-11-18T17:57:14.726281+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 602.2 ms
+2026-11-18T17:57:16.012868+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.4 ms
+2026-11-18T17:58:17.815409+00:00 | https://www.google.com | UP | HTTP 200 | 546.5 ms
+2026-11-18T17:58:19.801569+00:00 | https://github.com | UP | HTTP 200 | 718.9 ms
+2026-11-18T17:58:21.717598+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 663.1 ms
+2026-11-18T17:58:23.040170+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.7 ms
+2026-11-18T17:59:24.880910+00:00 | https://www.google.com | UP | HTTP 200 | 589.7 ms
+2026-11-18T17:59:26.955072+00:00 | https://github.com | UP | HTTP 200 | 829.9 ms
+2026-11-18T17:59:28.843740+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 624.0 ms
+2026-11-18T17:59:30.124482+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.0 ms
+2026-11-18T18:00:31.933836+00:00 | https://www.google.com | UP | HTTP 200 | 563.9 ms
+2026-11-18T18:00:33.887640+00:00 | https://github.com | UP | HTTP 200 | 701.1 ms
+2026-11-18T18:00:36.213422+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1022.3 ms
+2026-11-18T18:00:37.524853+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.5 ms
+2026-11-18T18:01:39.954999+00:00 | https://www.google.com | UP | HTTP 200 | 1188.5 ms
+2026-11-18T18:01:42.020642+00:00 | https://github.com | UP | HTTP 200 | 749.9 ms
+2026-11-18T18:01:43.876609+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 599.6 ms
+2026-11-18T18:01:45.158999+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.5 ms
+2026-11-18T18:02:47.089954+00:00 | https://www.google.com | UP | HTTP 200 | 663.0 ms
+2026-11-18T18:02:49.073435+00:00 | https://github.com | UP | HTTP 200 | 685.7 ms
+2026-11-18T18:02:51.018894+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 670.4 ms
+2026-11-18T18:02:52.287681+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.2 ms
+2026-11-18T18:03:54.083557+00:00 | https://www.google.com | UP | HTTP 200 | 535.0 ms
+2026-11-18T18:03:56.253875+00:00 | https://github.com | UP | HTTP 200 | 841.4 ms
+2026-11-18T18:03:58.600992+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 981.6 ms
+2026-11-18T18:04:00.110359+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 108.3 ms
+2026-11-18T18:05:01.849904+00:00 | https://www.google.com | UP | HTTP 200 | 464.4 ms
+2026-11-18T18:05:03.799047+00:00 | https://github.com | UP | HTTP 200 | 683.2 ms
+2026-11-18T18:05:05.629850+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 589.7 ms
+2026-11-18T18:05:06.873723+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.2 ms
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-18T18:14:09.426123+00:00 | https://www.google.com | UP | HTTP 200 | 544.6 ms
+2026-11-18T18:14:11.283470+00:00 | https://github.com | UP | HTTP 200 | 629.2 ms
+2026-11-18T18:14:13.154694+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 622.5 ms
+2026-11-18T18:14:14.549789+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 127.9 ms
+2026-11-18T18:15:16.295200+00:00 | https://www.google.com | UP | HTTP 200 | 484.9 ms
+2026-11-18T18:15:18.077015+00:00 | https://github.com | UP | HTTP 200 | 533.4 ms
+2026-11-18T18:15:19.865585+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 550.1 ms
+2026-11-18T18:15:21.136319+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.5 ms
+2026-11-18T18:16:23.131168+00:00 | https://www.google.com | UP | HTTP 200 | 765.4 ms
+2026-11-18T18:16:25.005448+00:00 | https://github.com | UP | HTTP 200 | 629.2 ms
+2026-11-18T18:16:26.835197+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 593.8 ms
+2026-11-18T18:16:28.098786+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.3 ms
+2026-11-18T18:17:29.789490+00:00 | https://www.google.com | UP | HTTP 200 | 458.9 ms
+2026-11-18T18:17:31.658356+00:00 | https://github.com | UP | HTTP 200 | 593.8 ms
+2026-11-18T18:17:33.504461+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 613.2 ms
+2026-11-18T18:17:34.733486+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.1 ms
+2026-11-18T18:18:36.497662+00:00 | https://www.google.com | UP | HTTP 200 | 514.5 ms
+2026-11-18T18:18:38.246811+00:00 | https://github.com | UP | HTTP 200 | 504.3 ms
+2026-11-18T18:18:40.093013+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 594.1 ms
+2026-11-18T18:18:41.333097+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.3 ms
+2026-11-18T18:19:43.079419+00:00 | https://www.google.com | UP | HTTP 200 | 508.4 ms
+2026-11-18T18:19:44.841190+00:00 | https://github.com | UP | HTTP 200 | 547.8 ms
+2026-11-18T18:19:46.686220+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 602.9 ms
+2026-11-18T18:19:47.942715+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.2 ms
+2026-11-18T18:20:49.782094+00:00 | https://www.google.com | UP | HTTP 200 | 584.7 ms
+2026-11-18T18:20:51.780711+00:00 | https://github.com | UP | HTTP 200 | 717.5 ms
+2026-11-18T18:20:53.649273+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 605.4 ms
+2026-11-18T18:20:55.050331+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 129.1 ms
+2026-11-18T18:21:56.869479+00:00 | https://www.google.com | UP | HTTP 200 | 576.0 ms
+2026-11-18T18:21:58.811025+00:00 | https://github.com | UP | HTTP 200 | 670.2 ms
+2026-11-18T18:22:00.719698+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 615.6 ms
+2026-11-18T18:22:02.004636+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 17.0 ms
+2026-11-18T18:23:03.919562+00:00 | https://www.google.com | UP | HTTP 200 | 519.2 ms
+2026-11-18T18:23:06.043089+00:00 | https://github.com | UP | HTTP 200 | 872.4 ms
+2026-11-18T18:23:07.902393+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 600.5 ms
+2026-11-18T18:23:09.160456+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.6 ms
+2026-11-18T18:24:10.966774+00:00 | https://www.google.com | UP | HTTP 200 | 563.1 ms
+2026-11-18T18:24:12.918525+00:00 | https://github.com | UP | HTTP 200 | 713.5 ms
+2026-11-18T18:24:14.868342+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 595.0 ms
+2026-11-18T18:24:16.114877+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.2 ms
+2026-11-18T18:25:17.982642+00:00 | https://www.google.com | UP | HTTP 200 | 585.2 ms
+2026-11-18T18:25:20.055885+00:00 | https://github.com | UP | HTTP 200 | 779.0 ms
+2026-11-18T18:25:21.893984+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 604.7 ms
+2026-11-18T18:25:23.157301+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.4 ms
+2026-11-18T18:26:24.891746+00:00 | https://www.google.com | UP | HTTP 200 | 484.0 ms
+2026-11-18T18:26:26.915434+00:00 | https://github.com | UP | HTTP 200 | 739.6 ms
+2026-11-18T18:26:28.731629+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 608.0 ms
+2026-11-18T18:26:30.154864+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.0 ms
+2026-11-18T18:27:31.980464+00:00 | https://www.google.com | UP | HTTP 200 | 496.2 ms
+2026-11-18T18:27:33.928538+00:00 | https://github.com | UP | HTTP 200 | 702.5 ms
+2026-11-18T18:27:36.303988+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 939.1 ms
+2026-11-18T18:27:37.794710+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.9 ms
+2026-11-18T18:28:40.324567+00:00 | https://www.google.com | UP | HTTP 200 | 1025.7 ms
+2026-11-18T18:28:42.291414+00:00 | https://github.com | UP | HTTP 200 | 596.2 ms
+2026-11-18T18:28:44.139487+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 612.3 ms
+2026-11-18T18:28:45.414890+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.3 ms
+2026-11-18T18:29:47.166813+00:00 | https://www.google.com | UP | HTTP 200 | 509.4 ms
+2026-11-18T18:29:49.071583+00:00 | https://github.com | UP | HTTP 200 | 624.2 ms
+2026-11-18T18:29:50.919206+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 616.8 ms
+2026-11-18T18:29:52.136771+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.6 ms
+2026-11-18T18:30:53.852673+00:00 | https://www.google.com | UP | HTTP 200 | 476.0 ms
+2026-11-18T18:30:56.337721+00:00 | https://github.com | UP | HTTP 200 | 1159.5 ms
+2026-11-18T18:30:58.273045+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 639.6 ms
+2026-11-18T18:30:59.524698+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.3 ms
+2026-11-18T18:32:01.300049+00:00 | https://www.google.com | UP | HTTP 200 | 514.7 ms
+2026-11-18T18:32:03.508113+00:00 | https://github.com | UP | HTTP 200 | 928.0 ms
+2026-11-18T18:32:05.934735+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 579.7 ms
+2026-11-18T18:32:07.215979+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.1 ms
+2026-11-18T18:33:08.997948+00:00 | https://www.google.com | UP | HTTP 200 | 494.3 ms
+2026-11-18T18:33:10.857569+00:00 | https://github.com | UP | HTTP 200 | 613.5 ms
+2026-11-18T18:33:12.744379+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 622.8 ms
+2026-11-18T18:33:14.038964+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.6 ms
+2026-11-18T18:34:15.985221+00:00 | https://www.google.com | UP | HTTP 200 | 571.0 ms
+2026-11-18T18:34:18.063984+00:00 | https://github.com | UP | HTTP 200 | 790.2 ms
+2026-11-18T18:34:19.927635+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 601.1 ms
+2026-11-18T18:34:21.248025+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.4 ms
+2026-11-18T18:35:23.080299+00:00 | https://www.google.com | UP | HTTP 200 | 480.8 ms
+2026-11-18T18:35:25.209437+00:00 | https://github.com | UP | HTTP 200 | 850.9 ms
+2026-11-18T18:35:27.191612+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 659.9 ms
+2026-11-18T18:35:28.508883+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.2 ms
+2026-11-18T18:36:30.407513+00:00 | https://www.google.com | UP | HTTP 200 | 653.1 ms
+2026-11-18T18:36:32.549126+00:00 | https://github.com | UP | HTTP 200 | 630.1 ms
+2026-11-18T18:36:34.436820+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 588.6 ms
+2026-11-18T18:36:35.771947+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 35.1 ms
+2026-11-18T18:37:38.254122+00:00 | https://www.google.com | UP | HTTP 200 | 1222.6 ms
+2026-11-18T18:37:40.338114+00:00 | https://github.com | UP | HTTP 200 | 747.9 ms
+2026-11-18T18:37:42.303962+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 695.8 ms
+2026-11-18T18:37:43.669464+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 75.3 ms
+2026-11-18T18:38:45.649875+00:00 | https://www.google.com | UP | HTTP 200 | 687.3 ms
+2026-11-18T18:38:47.600004+00:00 | https://github.com | UP | HTTP 200 | 699.6 ms
+2026-11-18T18:38:49.433539+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 588.5 ms
+2026-11-18T18:38:50.759189+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 57.9 ms
+2026-11-18T18:39:52.512597+00:00 | https://www.google.com | UP | HTTP 200 | 507.6 ms
+2026-11-18T18:39:54.887214+00:00 | https://github.com | UP | HTTP 200 | 1139.9 ms
+2026-11-18T18:39:56.739702+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 592.1 ms
+2026-11-18T18:39:58.008910+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.1 ms
+2026-11-18T18:41:00.019014+00:00 | https://www.google.com | UP | HTTP 200 | 786.0 ms
+2026-11-18T18:41:02.034648+00:00 | https://github.com | UP | HTTP 200 | 782.0 ms
+2026-11-18T18:41:03.954577+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 637.8 ms
+2026-11-18T18:41:05.486859+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.9 ms
+2026-11-18T18:42:07.478667+00:00 | https://www.google.com | UP | HTTP 200 | 524.1 ms
+2026-11-18T18:42:09.736780+00:00 | https://github.com | UP | HTTP 200 | 923.9 ms
+2026-11-18T18:42:11.745505+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 646.1 ms
+2026-11-18T18:42:13.242351+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.4 ms
+2026-11-18T18:43:15.182945+00:00 | https://www.google.com | UP | HTTP 200 | 621.6 ms
+2026-11-18T18:43:18.109116+00:00 | https://github.com | UP | HTTP 200 | 1689.2 ms
+2026-11-18T18:43:20.952142+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1319.7 ms
+2026-11-18T18:43:22.221833+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.2 ms
+2026-11-18T18:44:24.144076+00:00 | https://www.google.com | UP | HTTP 200 | 536.5 ms
+2026-11-18T18:44:25.979739+00:00 | https://github.com | UP | HTTP 200 | 617.4 ms
+2026-11-18T18:44:27.939751+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 668.9 ms
+2026-11-18T18:44:29.236986+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.7 ms
+2026-11-18T18:45:31.025527+00:00 | https://www.google.com | UP | HTTP 200 | 489.7 ms
+2026-11-18T18:45:32.994071+00:00 | https://github.com | UP | HTTP 200 | 752.0 ms
+2026-11-18T18:45:34.969062+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 701.6 ms
+2026-11-18T18:45:36.226572+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.2 ms
+2026-11-18T18:46:37.955790+00:00 | https://www.google.com | UP | HTTP 200 | 486.6 ms
+2026-11-18T18:46:39.964748+00:00 | https://github.com | UP | HTTP 200 | 773.2 ms
+2026-11-18T18:46:41.899791+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 695.3 ms
+2026-11-18T18:46:43.214362+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 22.3 ms
+2026-11-18T18:47:44.942331+00:00 | https://www.google.com | UP | HTTP 200 | 484.6 ms
+2026-11-18T18:47:47.115037+00:00 | https://github.com | UP | HTTP 200 | 730.2 ms
+2026-11-18T18:47:49.011905+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 641.8 ms
+2026-11-18T18:47:50.260300+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.6 ms
+2026-11-18T18:48:52.069053+00:00 | https://www.google.com | UP | HTTP 200 | 558.9 ms
+2026-11-18T18:48:53.926272+00:00 | https://github.com | UP | HTTP 200 | 611.8 ms
+2026-11-18T18:48:55.809511+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 656.2 ms
+2026-11-18T18:48:57.052345+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.3 ms
+2026-11-18T18:49:58.946056+00:00 | https://www.google.com | UP | HTTP 200 | 575.9 ms
+2026-11-18T18:50:00.770634+00:00 | https://github.com | UP | HTTP 200 | 604.5 ms
+2026-11-18T18:50:02.866512+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 848.7 ms
+2026-11-18T18:50:04.207390+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.4 ms
+2026-11-18T18:51:06.103328+00:00 | https://www.google.com | UP | HTTP 200 | 547.7 ms
+2026-11-18T18:51:07.930923+00:00 | https://github.com | UP | HTTP 200 | 572.8 ms
+2026-11-18T18:51:09.804472+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 639.4 ms
+2026-11-18T18:51:11.051778+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.7 ms
+2026-11-18T18:52:12.875830+00:00 | https://www.google.com | UP | HTTP 200 | 581.3 ms
+2026-11-18T18:52:15.016913+00:00 | https://github.com | UP | HTTP 200 | 877.8 ms
+2026-11-18T18:52:16.846091+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 589.8 ms
+2026-11-18T18:52:18.124452+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.7 ms
+2026-11-18T18:53:19.826036+00:00 | https://www.google.com | UP | HTTP 200 | 438.0 ms
+2026-11-18T18:53:21.740853+00:00 | https://github.com | UP | HTTP 200 | 683.6 ms
+2026-11-18T18:53:23.534151+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 569.0 ms
+2026-11-18T18:53:24.769384+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.4 ms
+2026-11-18T18:54:26.486006+00:00 | https://www.google.com | UP | HTTP 200 | 485.5 ms
+2026-11-18T18:54:28.394322+00:00 | https://github.com | UP | HTTP 200 | 703.4 ms
+2026-11-18T18:54:30.192983+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 556.5 ms
+2026-11-18T18:54:31.455105+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 34.6 ms
+2026-11-18T18:55:33.183060+00:00 | https://www.google.com | UP | HTTP 200 | 489.4 ms
+2026-11-18T18:55:35.006826+00:00 | https://github.com | UP | HTTP 200 | 595.7 ms
+2026-11-18T18:55:36.880735+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 605.5 ms
+2026-11-18T18:55:38.144573+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.0 ms
+2026-11-18T18:56:39.915190+00:00 | https://www.google.com | UP | HTTP 200 | 481.8 ms
+2026-11-18T18:56:41.753608+00:00 | https://github.com | UP | HTTP 200 | 617.0 ms
+2026-11-18T18:56:43.593647+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 621.3 ms
+2026-11-18T18:56:44.841040+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.9 ms
+2026-11-18T18:57:46.663851+00:00 | https://www.google.com | UP | HTTP 200 | 556.2 ms
+2026-11-18T18:57:48.591076+00:00 | https://github.com | UP | HTTP 200 | 682.5 ms
+2026-11-18T18:57:50.422058+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 585.0 ms
+2026-11-18T18:57:51.659835+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.8 ms
+2026-11-18T18:58:53.681715+00:00 | https://www.google.com | UP | HTTP 200 | 765.3 ms
+2026-11-18T18:58:55.716618+00:00 | https://github.com | UP | HTTP 200 | 653.1 ms
+2026-11-18T18:58:57.515408+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 576.0 ms
+2026-11-18T18:58:58.770612+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 16.5 ms
+2026-11-18T19:00:00.467194+00:00 | https://www.google.com | UP | HTTP 200 | 449.8 ms
+2026-11-18T19:00:02.374632+00:00 | https://github.com | UP | HTTP 200 | 620.8 ms
+2026-11-18T19:00:04.955619+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1207.0 ms
+2026-11-18T19:00:06.191015+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.7 ms
+2026-11-18T19:01:07.969034+00:00 | https://www.google.com | UP | HTTP 200 | 546.5 ms
+2026-11-18T19:01:09.791790+00:00 | https://github.com | UP | HTTP 200 | 603.1 ms
+2026-11-18T19:01:11.575601+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 569.5 ms
+2026-11-18T19:01:12.856311+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 17.1 ms
+2026-11-18T19:02:14.515417+00:00 | https://www.google.com | UP | HTTP 200 | 428.1 ms
+2026-11-18T19:02:17.111298+00:00 | https://github.com | UP | HTTP 200 | 1192.5 ms
+2026-11-18T19:02:19.644945+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 980.5 ms
+2026-11-18T19:02:21.117737+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.0 ms
+2026-11-18T19:03:23.130115+00:00 | https://www.google.com | UP | HTTP 200 | 627.6 ms
+2026-11-18T19:03:28.472578+00:00 | https://github.com | UP | HTTP 200 | 4074.3 ms
+2026-11-18T19:03:30.303830+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 594.6 ms
+2026-11-18T19:03:31.547110+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.2 ms
+2026-11-18T19:04:33.442153+00:00 | https://www.google.com | UP | HTTP 200 | 540.9 ms
+2026-11-18T19:04:35.500708+00:00 | https://github.com | UP | HTTP 200 | 738.5 ms
+2026-11-18T19:04:37.566461+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 784.4 ms
+2026-11-18T19:04:38.825880+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 15.8 ms
+2026-11-18T19:05:40.600944+00:00 | https://www.google.com | UP | HTTP 200 | 454.7 ms
+2026-11-18T19:05:42.470593+00:00 | https://github.com | UP | HTTP 200 | 653.8 ms
+2026-11-18T19:05:45.682038+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 554.7 ms
+2026-11-18T19:05:46.910081+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 19.9 ms
+2026-11-18T19:06:48.699325+00:00 | https://www.google.com | UP | HTTP 200 | 566.8 ms
+2026-11-18T19:06:52.584885+00:00 | https://github.com | UP | HTTP 200 | 2649.7 ms
+2026-11-18T19:06:55.068688+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1210.3 ms
+2026-11-18T19:06:56.365123+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.3 ms
+2026-11-18T19:07:58.124165+00:00 | https://www.google.com | UP | HTTP 200 | 519.3 ms
+2026-11-18T19:07:59.993980+00:00 | https://github.com | UP | HTTP 200 | 615.0 ms
+2026-11-18T19:08:01.856186+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 650.0 ms
+2026-11-18T19:08:03.508879+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.2 ms
+2026-11-18T19:09:05.580954+00:00 | https://www.google.com | UP | HTTP 200 | 832.1 ms
+2026-11-18T19:09:07.491963+00:00 | https://github.com | UP | HTTP 200 | 666.2 ms
+2026-11-18T19:09:09.319431+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 583.6 ms
+2026-11-18T19:09:10.569776+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.9 ms
+2026-11-18T19:10:12.311706+00:00 | https://www.google.com | UP | HTTP 200 | 488.8 ms
+2026-11-18T19:10:14.564334+00:00 | https://github.com | UP | HTTP 200 | 582.9 ms
+2026-11-18T19:10:16.300438+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 521.7 ms
+2026-11-18T19:10:17.635896+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 73.8 ms
+2026-11-18T19:11:19.502348+00:00 | https://www.google.com | UP | HTTP 200 | 573.1 ms
+2026-11-18T19:11:22.053361+00:00 | https://github.com | UP | HTTP 200 | 1310.0 ms
+2026-11-18T19:11:23.894923+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 583.3 ms
+2026-11-18T19:11:25.755648+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.9 ms
+2026-11-18T19:12:27.598439+00:00 | https://www.google.com | UP | HTTP 200 | 455.4 ms
+2026-11-18T19:12:29.741093+00:00 | https://github.com | UP | HTTP 200 | 909.1 ms
+2026-11-18T19:12:31.507532+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 536.8 ms
+2026-11-18T19:12:32.790746+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.5 ms
+2026-11-18T19:13:34.456630+00:00 | https://www.google.com | UP | HTTP 200 | 440.4 ms
+2026-11-18T19:13:36.296014+00:00 | https://github.com | UP | HTTP 200 | 595.1 ms
+2026-11-18T19:13:38.077771+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 570.2 ms
+2026-11-18T19:13:39.335545+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 19.8 ms
+2026-11-18T19:14:41.027109+00:00 | https://www.google.com | UP | HTTP 200 | 452.9 ms
+2026-11-18T19:14:42.924749+00:00 | https://github.com | UP | HTTP 200 | 684.4 ms
+2026-11-18T19:14:44.689520+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 548.5 ms
+2026-11-18T19:14:45.913170+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 18.2 ms
+2026-11-18T19:15:47.939121+00:00 | https://www.google.com | UP | HTTP 200 | 801.9 ms
+2026-11-18T19:15:49.892971+00:00 | https://github.com | UP | HTTP 200 | 701.9 ms
+2026-11-18T19:15:51.735635+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 594.2 ms
+2026-11-18T19:15:52.994524+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.7 ms
+2026-11-18T19:16:54.755359+00:00 | https://www.google.com | UP | HTTP 200 | 504.3 ms
+2026-11-18T19:16:56.625354+00:00 | https://github.com | UP | HTTP 200 | 626.4 ms
+2026-11-18T19:16:58.422711+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 574.3 ms
+2026-11-18T19:16:59.669067+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.6 ms
+2026-11-18T19:18:01.365062+00:00 | https://www.google.com | UP | HTTP 200 | 478.4 ms
+2026-11-18T19:18:03.164592+00:00 | https://github.com | UP | HTTP 200 | 545.5 ms
+2026-11-18T19:18:04.942859+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 557.6 ms
+2026-11-18T19:18:06.189421+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.5 ms
+2026-11-18T19:19:07.878159+00:00 | https://www.google.com | UP | HTTP 200 | 439.7 ms
+2026-11-18T19:19:09.704491+00:00 | https://github.com | UP | HTTP 200 | 590.8 ms
+2026-11-18T19:19:11.490486+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 544.6 ms
+2026-11-18T19:19:12.729898+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.0 ms
+2026-11-18T19:20:14.779204+00:00 | https://www.google.com | UP | HTTP 200 | 812.1 ms
+2026-11-18T19:20:16.691007+00:00 | https://github.com | UP | HTTP 200 | 661.7 ms
+2026-11-18T19:20:18.521162+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 590.8 ms
+2026-11-18T19:20:19.763923+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.2 ms
+2026-11-18T19:21:21.525592+00:00 | https://www.google.com | UP | HTTP 200 | 545.0 ms
+2026-11-18T19:21:23.473558+00:00 | https://github.com | UP | HTTP 200 | 719.1 ms
+2026-11-18T19:21:25.253046+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 542.2 ms
+2026-11-18T19:21:26.484398+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.2 ms
+2026-11-18T19:22:28.188620+00:00 | https://www.google.com | UP | HTTP 200 | 449.3 ms
+2026-11-18T19:22:30.024185+00:00 | https://github.com | UP | HTTP 200 | 599.0 ms
+2026-11-18T19:22:31.818572+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 565.7 ms
+2026-11-18T19:22:33.074408+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.0 ms
+2026-11-18T19:23:34.811447+00:00 | https://www.google.com | UP | HTTP 200 | 484.4 ms
+2026-11-18T19:23:36.614000+00:00 | https://github.com | UP | HTTP 200 | 563.7 ms
+2026-11-18T19:23:38.407644+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 568.0 ms
+2026-11-18T19:23:39.758583+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.5 ms
+2026-11-18T19:24:41.464994+00:00 | https://www.google.com | UP | HTTP 200 | 455.0 ms
+2026-11-18T19:24:43.328308+00:00 | https://github.com | UP | HTTP 200 | 663.6 ms
+2026-11-18T19:24:45.158881+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 566.6 ms
+2026-11-18T19:24:46.407057+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.0 ms
+2026-11-18T19:25:48.103899+00:00 | https://www.google.com | UP | HTTP 200 | 473.3 ms
+2026-11-18T19:25:49.989812+00:00 | https://github.com | UP | HTTP 200 | 677.2 ms
+2026-11-18T19:25:51.857941+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 613.7 ms
+2026-11-18T19:25:53.107139+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 32.5 ms
+2026-11-18T19:26:54.848497+00:00 | https://www.google.com | UP | HTTP 200 | 494.4 ms
+2026-11-18T19:26:56.663554+00:00 | https://github.com | UP | HTTP 200 | 535.5 ms
+2026-11-18T19:26:58.412524+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 549.9 ms
+2026-11-18T19:26:59.644195+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 16.5 ms
+2026-11-18T19:28:01.681557+00:00 | https://www.google.com | UP | HTTP 200 | 778.0 ms
+2026-11-18T19:28:03.560588+00:00 | https://github.com | UP | HTTP 200 | 646.7 ms
+2026-11-18T19:28:05.384977+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 599.5 ms
+2026-11-18T19:28:06.625446+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.0 ms
+2026-11-18T19:29:08.325426+00:00 | https://www.google.com | UP | HTTP 200 | 460.6 ms
+2026-11-18T19:29:10.189129+00:00 | https://github.com | UP | HTTP 200 | 622.7 ms
+2026-11-18T19:29:12.003548+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 589.8 ms
+2026-11-18T19:29:13.219959+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.0 ms
+2026-11-18T19:30:14.941723+00:00 | https://www.google.com | UP | HTTP 200 | 489.4 ms
+2026-11-18T19:30:16.770184+00:00 | https://github.com | UP | HTTP 200 | 588.0 ms
+2026-11-18T19:30:18.583567+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 571.5 ms
+2026-11-18T19:30:19.948505+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.2 ms
+2026-11-18T19:31:48.834281+00:00 | https://www.google.com | UP | HTTP 200 | 615.0 ms
+2026-11-18T19:31:51.052038+00:00 | https://github.com | UP | HTTP 200 | 684.5 ms
+2026-11-18T19:31:52.911676+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 591.4 ms
+2026-11-18T19:31:54.136201+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.8 ms
+2026-11-18T19:32:55.900753+00:00 | https://www.google.com | UP | HTTP 200 | 523.0 ms
+2026-11-18T19:32:58.372619+00:00 | https://github.com | UP | HTTP 200 | 1244.6 ms
+2026-11-18T19:33:00.387194+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 757.7 ms
+2026-11-18T19:33:01.697683+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.7 ms
+2026-11-18T19:34:03.520059+00:00 | https://www.google.com | UP | HTTP 200 | 559.7 ms
+2026-11-18T19:34:08.676758+00:00 | https://github.com | UP | HTTP 200 | 3892.5 ms
+2026-11-18T19:34:10.480876+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 565.7 ms
+2026-11-18T19:34:11.700690+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.0 ms
+2026-11-18T19:35:14.026671+00:00 | https://www.google.com | UP | HTTP 200 | 1023.1 ms
+2026-11-18T19:35:16.642968+00:00 | https://github.com | UP | HTTP 200 | 1396.3 ms
+2026-11-18T19:35:18.418145+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 573.7 ms
+2026-11-18T19:35:19.661238+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.5 ms
+2026-11-18T19:36:21.754611+00:00 | https://www.google.com | UP | HTTP 200 | 822.9 ms
+2026-11-18T19:36:25.990991+00:00 | https://github.com | UP | HTTP 200 | 2972.7 ms
+2026-11-18T19:36:27.925505+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 702.0 ms
+2026-11-18T19:36:29.180208+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.5 ms
+2026-11-18T19:37:30.855559+00:00 | https://www.google.com | UP | HTTP 200 | 440.4 ms
+2026-11-18T19:37:32.697372+00:00 | https://github.com | UP | HTTP 200 | 581.6 ms
+2026-11-18T19:37:34.486829+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 526.6 ms
+2026-11-18T19:37:35.738442+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.3 ms
+2026-11-18T19:38:37.530627+00:00 | https://www.google.com | UP | HTTP 200 | 535.3 ms
+2026-11-18T19:38:41.879411+00:00 | https://github.com | UP | HTTP 200 | 3137.3 ms
+2026-11-18T19:38:43.830897+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 699.8 ms
+2026-11-18T19:38:45.095334+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 14.8 ms
+2026-11-18T19:39:46.845588+00:00 | https://www.google.com | UP | HTTP 200 | 491.7 ms
+2026-11-18T19:39:48.688850+00:00 | https://github.com | UP | HTTP 200 | 608.3 ms
+2026-11-18T19:39:50.440515+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 543.4 ms
+2026-11-18T19:39:51.660157+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.7 ms
+2026-11-18T19:40:53.716486+00:00 | https://www.google.com | UP | HTTP 200 | 800.4 ms
+2026-11-18T19:40:56.461280+00:00 | https://github.com | UP | HTTP 200 | 1523.4 ms
+2026-11-18T19:40:58.239016+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 547.8 ms
+2026-11-18T19:40:59.506757+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 35.8 ms
+2026-11-18T19:42:01.218892+00:00 | https://www.google.com | UP | HTTP 200 | 478.4 ms
+2026-11-18T19:42:04.665290+00:00 | https://github.com | UP | HTTP 200 | 2222.9 ms
+2026-11-18T19:42:07.278723+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 533.1 ms
+2026-11-18T19:42:08.560274+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.2 ms
+2026-11-18T19:43:10.616512+00:00 | https://www.google.com | UP | HTTP 200 | 828.7 ms
+2026-11-18T19:43:14.161660+00:00 | https://github.com | UP | HTTP 200 | 2309.1 ms
+2026-11-18T19:43:15.960857+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 559.7 ms
+2026-11-18T19:43:17.224006+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.9 ms
+2026-11-18T19:44:19.345599+00:00 | https://www.google.com | UP | HTTP 200 | 882.0 ms
+2026-11-18T19:44:22.979012+00:00 | https://github.com | UP | HTTP 200 | 2403.0 ms
+2026-11-18T19:44:24.766456+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 574.9 ms
+2026-11-18T19:44:25.992402+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.1 ms
+2026-11-18T19:45:27.661726+00:00 | https://www.google.com | UP | HTTP 200 | 424.4 ms
+2026-11-18T19:45:29.405868+00:00 | https://github.com | UP | HTTP 200 | 528.2 ms
+2026-11-18T19:45:31.199274+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 555.9 ms
+2026-11-18T19:45:32.449211+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.8 ms
+2026-11-18T19:46:34.197887+00:00 | https://www.google.com | UP | HTTP 200 | 491.7 ms
+2026-11-18T19:46:36.103769+00:00 | https://github.com | UP | HTTP 200 | 697.4 ms
+2026-11-18T19:46:37.910088+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 565.8 ms
+2026-11-18T19:46:39.129848+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.2 ms
+2026-11-18T19:47:40.888765+00:00 | https://www.google.com | UP | HTTP 200 | 559.4 ms
+2026-11-18T19:47:44.225362+00:00 | https://github.com | UP | HTTP 200 | 2111.5 ms
+2026-11-18T19:47:46.237283+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 757.9 ms
+2026-11-18T19:47:47.488071+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.5 ms
+2026-11-18T19:48:49.430357+00:00 | https://www.google.com | UP | HTTP 200 | 691.8 ms
+2026-11-18T19:48:53.043084+00:00 | https://github.com | UP | HTTP 200 | 2375.3 ms
+2026-11-18T19:48:55.576640+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1306.5 ms
+2026-11-18T19:48:56.822969+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.3 ms
+2026-11-18T19:49:58.690152+00:00 | https://www.google.com | UP | HTTP 200 | 648.6 ms
+2026-11-18T19:50:01.504710+00:00 | https://github.com | UP | HTTP 200 | 1566.7 ms
+2026-11-18T19:50:03.421997+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 662.0 ms
+2026-11-18T19:50:04.651865+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.1 ms
+2026-11-18T19:51:06.368075+00:00 | https://www.google.com | UP | HTTP 200 | 482.2 ms
+2026-11-18T19:51:09.840942+00:00 | https://github.com | UP | HTTP 200 | 2252.4 ms
+2026-11-18T19:51:11.893513+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 798.6 ms
+2026-11-18T19:51:13.147306+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 8.9 ms
+2026-11-18T19:52:14.815010+00:00 | https://www.google.com | UP | HTTP 200 | 405.4 ms
+2026-11-18T19:52:20.005115+00:00 | https://github.com | UP | HTTP 200 | 3949.2 ms
+2026-11-18T19:52:24.699180+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 1314.0 ms
+2026-11-18T19:52:25.927605+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.8 ms
+2026-11-18T19:53:29.699906+00:00 | https://www.google.com | UP | HTTP 200 | 480.9 ms
+2026-11-18T19:53:34.092101+00:00 | https://github.com | UP | HTTP 200 | 3165.9 ms
+2026-11-18T19:53:35.908188+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 586.5 ms
+2026-11-18T19:53:37.140118+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.5 ms
+2026-11-18T19:54:38.858619+00:00 | https://www.google.com | UP | HTTP 200 | 490.9 ms
+2026-11-18T19:54:44.021115+00:00 | https://github.com | UP | HTTP 200 | 3935.8 ms
+2026-11-18T19:54:45.900577+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 655.3 ms
+2026-11-18T19:54:47.139994+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.6 ms
+2026-11-18T19:55:48.923934+00:00 | https://www.google.com | UP | HTTP 200 | 564.2 ms
+2026-11-18T19:55:53.696784+00:00 | https://github.com | UP | HTTP 200 | 1415.2 ms
+2026-11-18T19:55:55.512116+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 592.6 ms
+2026-11-18T19:55:56.786609+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 30.4 ms
+2026-11-18T19:56:58.548529+00:00 | https://www.google.com | UP | HTTP 200 | 521.4 ms
+2026-11-18T19:57:00.940627+00:00 | https://github.com | UP | HTTP 200 | 1174.4 ms
+2026-11-18T19:57:02.790110+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 613.0 ms
+2026-11-18T19:57:04.032967+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 13.1 ms
+2026-11-18T19:58:05.882051+00:00 | https://www.google.com | UP | HTTP 200 | 599.4 ms
+2026-11-18T19:58:09.165704+00:00 | https://github.com | UP | HTTP 200 | 2059.4 ms
+2026-11-18T19:58:11.315203+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 907.5 ms
+2026-11-18T19:58:12.544488+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.7 ms
+2026-11-18T19:59:14.269418+00:00 | https://www.google.com | UP | HTTP 200 | 511.4 ms
+2026-11-18T19:59:17.079452+00:00 | https://github.com | UP | HTTP 200 | 1589.1 ms
+2026-11-18T19:59:19.188290+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 858.5 ms
+2026-11-18T19:59:20.430642+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.1 ms
+2026-11-18T20:00:22.113623+00:00 | https://www.google.com | UP | HTTP 200 | 463.2 ms
+2026-11-18T20:00:24.628943+00:00 | https://github.com | UP | HTTP 200 | 1289.0 ms
+2026-11-18T20:00:26.616734+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 755.7 ms
+2026-11-18T20:00:27.828011+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.9 ms
+2026-11-18T20:01:29.471843+00:00 | https://www.google.com | UP | HTTP 200 | 400.0 ms
+2026-11-18T20:01:31.687312+00:00 | https://github.com | UP | HTTP 200 | 1000.2 ms
+2026-11-18T20:01:33.514408+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 604.6 ms
+2026-11-18T20:01:34.763221+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.3 ms
+2026-11-18T20:02:36.791804+00:00 | https://www.google.com | UP | HTTP 200 | 817.7 ms
+2026-11-18T20:02:39.393455+00:00 | https://github.com | UP | HTTP 200 | 1360.9 ms
+2026-11-18T20:02:41.257555+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 632.4 ms
+2026-11-18T20:02:42.478540+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.0 ms
+2026-11-18T20:03:44.244507+00:00 | https://www.google.com | UP | HTTP 200 | 526.7 ms
+2026-11-18T20:03:46.415998+00:00 | https://github.com | UP | HTTP 200 | 957.6 ms
+2026-11-18T20:03:48.601021+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 956.2 ms
+2026-11-18T20:03:49.842983+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.1 ms
+2026-11-18T20:04:52.167319+00:00 | https://www.google.com | UP | HTTP 200 | 1094.9 ms
+2026-11-18T20:04:56.321182+00:00 | https://github.com | UP | HTTP 200 | 2881.3 ms
+2026-11-18T20:04:58.204694+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 661.7 ms
+2026-11-18T20:04:59.420904+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.3 ms
+2026-11-18T20:06:01.458502+00:00 | https://www.google.com | UP | HTTP 200 | 798.3 ms
+2026-11-18T20:06:03.398556+00:00 | https://github.com | UP | HTTP 200 | 719.8 ms
+2026-11-18T20:06:05.307090+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 657.8 ms
+2026-11-18T20:06:06.554123+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 21.7 ms
+2026-11-18T20:07:08.241897+00:00 | https://www.google.com | UP | HTTP 200 | 451.7 ms
+2026-11-18T20:07:09.983528+00:00 | https://github.com | UP | HTTP 200 | 530.1 ms
+2026-11-18T20:07:11.769909+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 573.7 ms
+2026-11-18T20:07:12.984163+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 15.8 ms
+2026-11-18T20:08:15.002042+00:00 | https://www.google.com | UP | HTTP 200 | 800.9 ms
+2026-11-18T20:08:17.448942+00:00 | https://github.com | UP | HTTP 200 | 1195.0 ms
+2026-11-18T20:08:19.190643+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 514.8 ms
+2026-11-18T20:08:20.413904+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 11.1 ms
+2026-11-18T20:09:22.458768+00:00 | https://www.google.com | UP | HTTP 200 | 812.4 ms
+2026-11-18T20:09:24.604619+00:00 | https://github.com | UP | HTTP 200 | 924.5 ms
+2026-11-18T20:09:26.394943+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 567.7 ms
+2026-11-18T20:09:27.644154+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.6 ms
+2026-11-18T20:10:29.831167+00:00 | https://www.google.com | UP | HTTP 200 | 929.7 ms
+2026-11-18T20:10:31.705379+00:00 | https://github.com | UP | HTTP 200 | 627.6 ms
+2026-11-18T20:10:33.554981+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 653.4 ms
+2026-11-18T20:10:34.781846+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.5 ms
+2026-11-18T20:11:36.426052+00:00 | https://www.google.com | UP | HTTP 200 | 411.2 ms
+2026-11-18T20:11:38.203670+00:00 | https://github.com | UP | HTTP 200 | 580.0 ms
+2026-11-18T20:11:39.957517+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 541.8 ms
+2026-11-18T20:11:41.207806+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 35.9 ms
+2026-11-18T20:12:42.874907+00:00 | https://www.google.com | UP | HTTP 200 | 445.3 ms
+2026-11-18T20:12:44.623643+00:00 | https://github.com | UP | HTTP 200 | 537.7 ms
+2026-11-18T20:12:46.376063+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 549.9 ms
+2026-11-18T20:12:47.612556+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.8 ms
+2026-11-18T20:13:49.279013+00:00 | https://www.google.com | UP | HTTP 200 | 436.7 ms
+2026-11-18T20:13:51.046632+00:00 | https://github.com | UP | HTTP 200 | 547.0 ms
+2026-11-18T20:13:52.794903+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 539.6 ms
+2026-11-18T20:13:54.003465+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.0 ms
+2026-11-18T20:21:57.867641+00:00 | https://www.google.com | DOWN | HTTP 0 | 69.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7e2fb77b8490>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:25:57.764794+00:00 | https://github.com | DOWN | HTTP 0 | 106.6 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7e2fb77b8af0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:26:07.786391+00:00 | https://www.wikipedia.org | DOWN | HTTP 0 | 7.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by NewConnectionError("HTTPConnection(host='13.211.215.254', port=5000): Failed to establish a new connection: [Errno 113] No route to host"))
+2026-11-19T05:26:09.262017+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 2.6 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7e2fb77b97b0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-19T05:51:14.593793+00:00 | https://www.google.com | UP | HTTP 200 | 2911.6 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7a7bf8ee3cb0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:51:29.068934+00:00 | https://github.com | UP | HTTP 200 | 4462.2 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7a7bf8809bd0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:51:41.421430+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 2340.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7a7bf8809810>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:51:53.057135+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 1623.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7a7bf88296e0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-19T05:52:45.426148+00:00 | https://www.google.com | UP | HTTP 200 | 3997.5 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x714136e7bcb0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:53:00.914531+00:00 | https://github.com | UP | HTTP 200 | 5475.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7141367bdbd0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:53:13.894961+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 2967.6 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7141367bd810>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+2026-11-19T05:53:24.158105+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 251.5 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7141367dd6e0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-19T05:54:29.777390+00:00 | https://www.google.com | UP | HTTP 200 | 1308.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='13.211.215.254', port=5000): Max retries exceeded with url: /api/report (Caused by ConnectTimeoutError(<HTTPConnection(host='13.211.215.254', port=5000) at 0x7193691e7cb0>, 'Connection to 13.211.215.254 timed out. (connect timeout=10)'))
+Monitor started. Reporting to http://YOUR_EC2_PUBLIC_IP:5000/api/report
+2026-11-28T18:31:55.673772+00:00 | https://www.google.com | UP | HTTP 200 | 577.4 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-28T18:31:56.935512+00:00 | https://github.com | UP | HTTP 200 | 834.5 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-28T18:31:57.691995+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 747.2 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-28T18:31:58.058939+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 360.1 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+Monitor started. Reporting to http://YOUR_EC2_PUBLIC_IP:5000/api/report
+2026-11-28T18:32:14.261830+00:00 | https://www.google.com | UP | HTTP 200 | 749.3 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-28T18:32:14.906546+00:00 | https://github.com | UP | HTTP 200 | 627.9 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-28T18:32:15.536545+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 620.0 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-28T18:32:15.553053+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.5 ms
+  ! could not reach EC2 server: HTTPConnectionPool(host='your_ec2_public_ip', port=5000): Max retries exceeded with url: /api/report (Caused by NameResolutionError("HTTPConnection(host='your_ec2_public_ip', port=5000): Failed to resolve 'your_ec2_public_ip' ([Errno -3] Temporary failure in name resolution)"))
+Monitor started. Reporting to http://13.211.215.254:5000/api/report
+2026-11-28T18:33:09.797370+00:00 | https://www.google.com | UP | HTTP 200 | 607.9 ms
+2026-11-28T18:33:11.936427+00:00 | https://github.com | UP | HTTP 200 | 681.0 ms
+2026-11-28T18:33:13.856090+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 593.4 ms
+2026-11-28T18:33:15.179603+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.4 ms
+2026-11-28T18:34:17.030079+00:00 | https://www.google.com | UP | HTTP 200 | 610.0 ms
+2026-11-28T18:34:19.349194+00:00 | https://github.com | UP | HTTP 200 | 725.8 ms
+2026-11-28T18:34:21.296049+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 665.6 ms
+2026-11-28T18:34:22.736018+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 157.8 ms
+2026-11-28T18:35:24.955575+00:00 | https://www.google.com | UP | HTTP 200 | 892.1 ms
+2026-11-28T18:35:26.899338+00:00 | https://github.com | UP | HTTP 200 | 678.4 ms
+2026-11-28T18:35:28.849882+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 679.4 ms
+2026-11-28T18:35:30.151250+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 9.9 ms
+2026-11-28T18:36:32.326146+00:00 | https://www.google.com | UP | HTTP 200 | 959.4 ms
+2026-11-28T18:36:34.296486+00:00 | https://github.com | UP | HTTP 200 | 679.1 ms
+2026-11-28T18:36:36.181592+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 601.3 ms
+2026-11-28T18:36:37.458230+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 10.6 ms
+2026-11-28T18:37:39.319603+00:00 | https://www.google.com | UP | HTTP 200 | 572.5 ms
+2026-11-28T18:37:41.130997+00:00 | https://github.com | UP | HTTP 200 | 584.3 ms
+2026-11-28T18:37:43.055186+00:00 | https://www.wikipedia.org | UP | HTTP 200 | 595.0 ms
+2026-11-28T18:37:44.342368+00:00 | https://thissitedoesnotexist123.com | DOWN | HTTP 0 | 12.4 ms
